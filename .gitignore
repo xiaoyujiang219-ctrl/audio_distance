@@ -1,0 +1,18 @@
+# 依赖
+node_modules/
+frontend/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.env
+
+# 上传的音频文件
+Storage/*
+!Storage/.gitkeep
+
+# 系统
+.DS_Store
+*.local
